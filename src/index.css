@@ -1,0 +1,14 @@
+/* 1. Google Fonts (top most) */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+/* 2. Tailwind v4 */
+@import "tailwindcss";
+
+/* 3. Dark mode custom variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 4. Global Font */
+* {
+  font-family: "Manrope", sans-serif;
+
+}
